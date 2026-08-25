@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Resume & Scroll Story",
+  "description": "An interactive, scroll-driven chronological career story and interactive resume with physics-based motion, editorial typography, and milestone scenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
